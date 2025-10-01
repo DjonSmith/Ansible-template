@@ -1,0 +1,9 @@
+self:
+  hosts:
+    self_host:
+      ansible_host: 127.0.0.1
+
+VMs:
+  hosts:  
+    home_lab:
+      ansible_host: 192.168.122.131
